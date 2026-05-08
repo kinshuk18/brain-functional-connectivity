@@ -1,0 +1,17 @@
+============================================================
+ EXPERIMENT 4: Ensemble Classifier on ADVANCED Dataset (80/20)
+============================================================
+[1/3] Loading Mixup + Noisy Augmented Data...
+[2/3] Executing 80/20 randomized split...
+      -> Training Set: 256 matrices
+      -> Testing Set:  64 matrices
+[3/3] Training the Council of Models on the advanced dataset...
+
+============================================================
+ ADVANCED DATASET PERFORMANCE REPORT
+============================================================
+ Accuracy:  100.0%
+ Precision: 100.0%
+ Recall:    100.0%
+============================================================
+

@@ -1,0 +1,20 @@
+============================================================
+ EXPERIMENT 2: Dimensionality Reduction Benchmark (PCA vs Lasso)
+============================================================
+[1/4] Loading Static FC Data...
+[2/4] Analyzing PCA Variance...
+      -> Saved 'exp2_pca_variance_plot_augmented.png'
+      -> 66 components explain 90% of the brain variance.
+
+[3/4] Running LOOCV Benchmark on 3 Pipelines...
+
+[4/4] Benchmark Complete. Generating Report...
+
+============================================================
+ PERFORMANCE COMPARISON (N=40, LOOCV)
+============================================================
+1. Raw Features (No PCA). Accuracy: 100.0% | Precision: 100.0% | Recall: 100.0%
+2. PCA (n=66)............ Accuracy: 100.0% | Precision: 100.0% | Recall: 100.0%
+3. LASSO Selection....... Accuracy:  99.4% | Precision:  98.8% | Recall: 100.0%
+============================================================
+

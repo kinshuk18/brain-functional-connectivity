@@ -1,0 +1,17 @@
+============================================================
+ EXPERIMENT 3: Graph Topological Features (Network Science)
+============================================================
+[1/3] Converting Brain Matrices to Network Graphs...
+      Successfully extracted 96 topological features per subject.
+
+[2/3] Running LOOCV Evaluation (StandardScaler -> SVM)...
+[3/3] Generating Results...
+
+============================================================
+ GRAPH THEORY TOPOLOGY MODEL RESULTS
+============================================================
+ Accuracy:  92.5%
+ Precision: 100.0%
+ Recall:    85.0%
+============================================================
+

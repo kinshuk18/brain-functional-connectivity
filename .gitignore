@@ -1,0 +1,25 @@
+# Environments
+cnn_env/
+venv/
+.env
+
+# Datasets and Matrices
+*.zip
+data/
+anatomical/
+functional/
+CN_fc/
+MCI_fc/
+nifti/
+preprocessed/
+dfc_matrices/
+fsl_processing/
+advanced_augmented_data/
+augmented_data/
+
+# Logs and large binary files
+logs/
+*.log
+*.npy
+*.out
+__pycache__/
